@@ -21,3 +21,7 @@ Here's 2014's:
 These are the font's I'm subsetting:
 
 > @:/. CEHIKLMOPSTUYcehiklmopstuy
+
+### UPDATE:
+
+I think it's best to disable "Fix Vertical Metrics". I don't want anything adding extra space below my font.
