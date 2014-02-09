@@ -4,7 +4,7 @@ These are steps on how to include non-spacing and non-marking glyphs using FontL
 
 Assuming you already have your icon/logo setup:
 
-![screen][docs/1.png]
+![1](https://f.cloud.github.com/assets/218624/2118902/516f961a-912c-11e3-9d8c-f5dc6059899b.png)
 
 ### 2) Enable desired "blank" glyphs:
 
@@ -18,17 +18,17 @@ For this font, here's a list of characters I want to be non-spacing and non-mark
 
 Double-click to "enable" each desired glyph. The end result should look something like this:
 
-![screen][docs/2.png]
+![2](https://f.cloud.github.com/assets/218624/2118901/516f943a-912c-11e3-96f0-704e51754674.png)
 
 **Note:** After double clicking, you'll notice that the "Glyph Properties" window will assign that glyph default values:
 
-![screen][docs/3.png]
+![3](https://f.cloud.github.com/assets/218624/2118904/51706284-912c-11e3-8cb1-5ae40ce06bef.png)
 
 ### 3) Select only the blanks:
 
 Using <kbd>Command</kbd> `+` <kbd>Click</kbd>, select all of the blank glyphs:
 
-![screen][docs/4.png]
+![4](https://f.cloud.github.com/assets/218624/2118903/5170495c-912c-11e3-8762-733bd636e733.png)
 
 ### 4) Make all the glyphs to have zero width:
 
@@ -36,7 +36,7 @@ Choose: `Tools` → `Action...` → `Metrics` → `Set width (0 C)`.
 
 In the "Set width to" input field, type `0` and click "Ok".
 
-![screen][docs/5.png]
+![5](https://f.cloud.github.com/assets/218624/2118905/5170faaa-912c-11e3-9723-690d5f22cf81.png)
 
 **Note:** If prompted, click "yes" to apply to all selected glyphs.
 
@@ -48,7 +48,7 @@ Check the "Proportional Scale" checkbox and type "0.01" into the "Horizontal Sca
 
 **Do not** apply to entire font (as we only want to apply the scale to the selected glyphs).
 
-![screen][docs/6.png]
+![6](https://f.cloud.github.com/assets/218624/2118906/5182cd20-912c-11e3-8b26-6319e2ff1864.png)
 
 **Note:** If prompted, click "yes" to apply to all selected glyphs.
 
@@ -58,7 +58,7 @@ Repeat three or more times.
 
 Choose: `Tools` → `Action...` → `Hints and Guidelines` → `Remove hints/guides [BL N]`.
 
-![screen][docs/7.png]
+![7](https://f.cloud.github.com/assets/218624/2118908/5184a208-912c-11e3-8055-bd3167fe3551.png)
 
 **Note:** If prompted, click "yes" to apply to all selected glyphs.
 
@@ -68,7 +68,7 @@ Choose: `Tools` → `Action...` → `Contour` → `CleanUp [E,4]` → `Simplify 
 
 Uncheck "Insert nodes at extremes (recommended)" box and type "1" into the "Simplify paths" input field.
 
-![screen][docs/8.png]
+![8](https://f.cloud.github.com/assets/218624/2118907/51843188-912c-11e3-9dab-631e30154009.png)
 
 **Note:** If prompted, click "yes" to apply to all selected glyphs.
 
@@ -76,7 +76,7 @@ Uncheck "Insert nodes at extremes (recommended)" box and type "1" into the "Simp
 
 For what it's worth, here's the final look of the font when finished:
 
-![screen][docs/final.png]
+![final](https://f.cloud.github.com/assets/218624/2118909/5185363c-912c-11e3-82c7-eb7f5f0d8034.png)
 
 ---
 
