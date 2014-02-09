@@ -1,0 +1,138 @@
+After Font Squirrel has generated the files, crack open the CSS and clean up the tabs/spaces and remove comments and line returns. The file should end up looking like:
+
+```css
+@font-face {
+	font-family: 'hulseregular';
+	src: url('hulse.eot');
+	src: url('hulse.eot?#iefix') format('embedded-opentype'),
+	     url('hulse.woff') format('woff'),
+	     url('hulse.ttf') format('truetype'),
+	     url('hulse.svg#hulseregular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+```
+
+Other tweaks:
+
+1. Re-name the font to `hulse`.
+1. Change `#hulseregular` to `#hulse`.
+
+End result:
+
+```css
+@font-face {
+	font-family: 'hulse';
+	src: url('hulse.eot');
+	src: url('hulse.eot?#iefix') format('embedded-opentype'),
+	     url('hulse.woff') format('woff'),
+	     url('hulse.ttf') format('truetype'),
+	     url('hulse.svg#hulse') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+```
+
+Open the `svg` file and find/replace all instance of `hulseregular` with `hulse`.
+
+For example, before:
+
+```xml
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg xmlns="http://www.w3.org/2000/svg">
+<metadata></metadata>
+<defs>
+<font id="hulseregular" horiz-adv-x="0" >
+<font-face units-per-em="1000" ascent="800" descent="-200" />
+<missing-glyph horiz-adv-x="500" />
+<glyph />
+<glyph unicode="&#xd;" />
+<glyph />
+<glyph />
+<glyph unicode=" " />
+<glyph unicode="." />
+<glyph unicode="/" />
+<glyph unicode=":" />
+<glyph unicode="@" />
+<glyph unicode="C" />
+<glyph unicode="E" />
+<glyph unicode="H" />
+<glyph unicode="I" />
+<glyph unicode="K" />
+<glyph unicode="L" />
+<glyph unicode="M" horiz-adv-x="1699" d="M0 930v70h204q40 0 76 -15.5t62 -41.5t41.5 -62t15.5 -76v-146q40 62 88 115q20 22 43.5 45t50 42.5t54.5 34.5t58 23q38 10 73 10q21 1 41 -3q53 -10 93 -39.5t63 -77t23 -108.5v-41q1 2 13 19.5t31.5 43t46.5 55.5t59.5 58t68.5 50.5t75 32.5q38 10 73 10q21 1 41 -3 q53 -10 93 -39.5t63 -77t23 -108.5v-506q0 -26 10 -48.5t27 -39.5t40 -27t49 -10v-70h-204q-41 0 -76.5 15.5t-62 41.5t-42 61.5t-15.5 76.5v280q0 33 -12.5 61.5t-33.5 49.5t-49.5 33.5t-60.5 12.5t-60 -12t-49 -32t-34 -48t-14 -59v-286q0 -26 10 -48.5t27 -39.5t40 -27 t49 -10v-70h-204q-41 0 -76.5 15.5t-61.5 41.5t-41.5 61.5t-15.5 76.5v280q0 33 -12.5 61.5t-34 49.5t-50 33.5t-60.5 12.5q-33 0 -61.5 -12.5t-49.5 -33.5t-33.5 -49.5t-12.5 -61.5v-280q0 -26 10 -48.5t27 -39.5t40 -27t49 -10v-70h-204q-41 0 -76.5 15.5t-62 41.5 t-42 61.5t-15.5 76.5v610q0 26 -10 48.5t-27 39.5t-39.5 27t-48.5 10z" />
+<glyph unicode="O" />
+<glyph unicode="P" />
+<glyph unicode="S" />
+<glyph unicode="T" />
+<glyph unicode="U" />
+<glyph unicode="Y" />
+<glyph unicode="c" />
+<glyph unicode="e" />
+<glyph unicode="h" />
+<glyph unicode="i" />
+<glyph unicode="k" />
+<glyph unicode="l" />
+<glyph unicode="m" horiz-adv-x="1000" d="M0 500q0 69 18 133t50.5 119.5t78 101t101 78t119.5 50.5t133 18q103 0 194.5 -39.5t159 -107t107 -159t39.5 -194.5q0 -69 -18 -133t-50.5 -119.5t-78 -101t-101 -78t-119.5 -50.5t-133 -18t-133 18t-119.5 50.5t-101 78t-78 101t-50.5 119.5t-18 133zM169 681 q20 0 34.5 -14t14.5 -34v-238q0 -32 22 -54t54 -22h80v27q-20 0 -34.5 14.5t-14.5 34.5v109q0 26 17.5 43.5t43.5 17.5q25 0 43 -17.5t18 -43.5v-109q0 -32 22 -54t54 -22h79v27q-20 0 -34.5 14.5t-14.5 34.5v111q2 25 19 42t42 17q26 0 43.5 -17.5t17.5 -43.5v-109 q0 -32 22 -54t54 -22h80v27q-20 0 -34.5 14.5t-14.5 34.5v197q0 24 -9 42.5t-25 29.5q-16 12 -36 16q-8 1 -15 1q-14 0 -29 -4q-23 -6 -43 -22t-36 -33t-25.5 -31t-10.5 -15v16q0 24 -9 42.5t-24.5 30t-35.5 15.5q-8 1 -16 1q-14 0 -29 -4q-23 -6 -43.5 -23t-36.5 -34 q-18 -20 -34 -44v57q0 32 -22 54t-54 22h-80v-28z" />
+<glyph unicode="o" />
+<glyph unicode="p" />
+<glyph unicode="s" />
+<glyph unicode="t" />
+<glyph unicode="u" />
+<glyph unicode="y" />
+<glyph unicode="&#x25fc;" horiz-adv-x="500" d="M0 0z" />
+</font>
+</defs></svg> 
+```
+
+... and after:
+
+```xml
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg xmlns="http://www.w3.org/2000/svg">
+<metadata></metadata>
+<defs>
+<font id="hulse" horiz-adv-x="0" >
+<font-face units-per-em="1000" ascent="800" descent="-200" />
+<missing-glyph horiz-adv-x="500" />
+<glyph />
+<glyph unicode="&#xd;" />
+<glyph />
+<glyph />
+<glyph unicode=" " />
+<glyph unicode="." />
+<glyph unicode="/" />
+<glyph unicode=":" />
+<glyph unicode="@" />
+<glyph unicode="C" />
+<glyph unicode="E" />
+<glyph unicode="H" />
+<glyph unicode="I" />
+<glyph unicode="K" />
+<glyph unicode="L" />
+<glyph unicode="M" horiz-adv-x="1699" d="M0 930v70h204q40 0 76 -15.5t62 -41.5t41.5 -62t15.5 -76v-146q40 62 88 115q20 22 43.5 45t50 42.5t54.5 34.5t58 23q38 10 73 10q21 1 41 -3q53 -10 93 -39.5t63 -77t23 -108.5v-41q1 2 13 19.5t31.5 43t46.5 55.5t59.5 58t68.5 50.5t75 32.5q38 10 73 10q21 1 41 -3 q53 -10 93 -39.5t63 -77t23 -108.5v-506q0 -26 10 -48.5t27 -39.5t40 -27t49 -10v-70h-204q-41 0 -76.5 15.5t-62 41.5t-42 61.5t-15.5 76.5v280q0 33 -12.5 61.5t-33.5 49.5t-49.5 33.5t-60.5 12.5t-60 -12t-49 -32t-34 -48t-14 -59v-286q0 -26 10 -48.5t27 -39.5t40 -27 t49 -10v-70h-204q-41 0 -76.5 15.5t-61.5 41.5t-41.5 61.5t-15.5 76.5v280q0 33 -12.5 61.5t-34 49.5t-50 33.5t-60.5 12.5q-33 0 -61.5 -12.5t-49.5 -33.5t-33.5 -49.5t-12.5 -61.5v-280q0 -26 10 -48.5t27 -39.5t40 -27t49 -10v-70h-204q-41 0 -76.5 15.5t-62 41.5 t-42 61.5t-15.5 76.5v610q0 26 -10 48.5t-27 39.5t-39.5 27t-48.5 10z" />
+<glyph unicode="O" />
+<glyph unicode="P" />
+<glyph unicode="S" />
+<glyph unicode="T" />
+<glyph unicode="U" />
+<glyph unicode="Y" />
+<glyph unicode="c" />
+<glyph unicode="e" />
+<glyph unicode="h" />
+<glyph unicode="i" />
+<glyph unicode="k" />
+<glyph unicode="l" />
+<glyph unicode="m" horiz-adv-x="1000" d="M0 500q0 69 18 133t50.5 119.5t78 101t101 78t119.5 50.5t133 18q103 0 194.5 -39.5t159 -107t107 -159t39.5 -194.5q0 -69 -18 -133t-50.5 -119.5t-78 -101t-101 -78t-119.5 -50.5t-133 -18t-133 18t-119.5 50.5t-101 78t-78 101t-50.5 119.5t-18 133zM169 681 q20 0 34.5 -14t14.5 -34v-238q0 -32 22 -54t54 -22h80v27q-20 0 -34.5 14.5t-14.5 34.5v109q0 26 17.5 43.5t43.5 17.5q25 0 43 -17.5t18 -43.5v-109q0 -32 22 -54t54 -22h79v27q-20 0 -34.5 14.5t-14.5 34.5v111q2 25 19 42t42 17q26 0 43.5 -17.5t17.5 -43.5v-109 q0 -32 22 -54t54 -22h80v27q-20 0 -34.5 14.5t-14.5 34.5v197q0 24 -9 42.5t-25 29.5q-16 12 -36 16q-8 1 -15 1q-14 0 -29 -4q-23 -6 -43 -22t-36 -33t-25.5 -31t-10.5 -15v16q0 24 -9 42.5t-24.5 30t-35.5 15.5q-8 1 -16 1q-14 0 -29 -4q-23 -6 -43.5 -23t-36.5 -34 q-18 -20 -34 -44v57q0 32 -22 54t-54 22h-80v-28z" />
+<glyph unicode="o" />
+<glyph unicode="p" />
+<glyph unicode="s" />
+<glyph unicode="t" />
+<glyph unicode="u" />
+<glyph unicode="y" />
+<glyph unicode="&#x25fc;" horiz-adv-x="500" d="M0 0z" />
+</font>
+</defs></svg> 
+```
