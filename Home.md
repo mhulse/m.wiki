@@ -5,3 +5,5 @@
 ## [[FontLab Studio font export]]
 
 ## [[FontLab Studio font info settings]]
+
+## [[SVG fix]]
