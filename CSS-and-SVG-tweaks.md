@@ -17,20 +17,22 @@ Other tweaks:
 
 1. Re-name the font to `hulse`.
 1. Change `#hulseregular` to `#hulse`.
+1. Convert single quotes to double.
 
 End result:
 
 ```css
 @font-face {
-	font-family: 'hulse';
-	src: url('hulse.eot');
-	src: url('hulse.eot?#iefix') format('embedded-opentype'),
-	     url('hulse.woff') format('woff'),
-	     url('hulse.ttf') format('truetype'),
-	     url('hulse.svg#hulse') format('svg');
+	font-family: "hulse";
+	src: url("hulse.eot");
+	src: url("hulse.eot?#iefix") format("embedded-opentype"),
+	     url("hulse.woff")       format("woff"),
+	     url("hulse.ttf")        format("truetype"),
+	     url("hulse.svg#hulse")  format("svg");
 	font-weight: normal;
 	font-style: normal;
 }
+
 ```
 
 Open the `svg` file and find/replace all instance of `hulseregular` with `hulse`.
