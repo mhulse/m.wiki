@@ -13,3 +13,11 @@ To use, create a file named `generator_config.txt`, copy/paste the above, save, 
 Here's a screen shot of all the settings used from my last generation:
 
 ![create your own font-face kits_font squirrel_20130304_234627](https://f.cloud.github.com/assets/218624/2118919/3535fbb4-912d-11e3-971a-a9c9cf171cc8.png)
+
+Here's 2014's:
+
+![2014](https://f.cloud.github.com/assets/218624/2119011/5c9ea52a-9137-11e3-9f94-6e4d492ad67e.png)
+
+These are the font's I'm subsetting:
+
+> @:/. CEHIKLMOPSTUYcehiklmopstuy
