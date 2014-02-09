@@ -1,8 +1,4 @@
-
-
-## How to include non-spacing and non-marking glyphs:
-
-Using FontLab Studio v5.1.3, Mac:
+These are steps on how to include non-spacing and non-marking glyphs using FontLab Studio v5.1.3, Mac.
 
 ### 1) Open `.vfb`:
 
