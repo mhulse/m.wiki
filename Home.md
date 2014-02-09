@@ -6,4 +6,4 @@
 
 ## [[FontLab Studio font info settings]]
 
-## [[SVG fix]]
+## [[CSS and SVG tweaks]]
