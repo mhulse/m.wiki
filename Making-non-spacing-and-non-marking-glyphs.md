@@ -24,13 +24,13 @@ Double-click to "enable" each desired glyph. The end result should look somethin
 
 ![screen][docs/3.png]
 
-### 2) Select only the blanks:
+### 3) Select only the blanks:
 
 Using <kbd>Command</kbd> `+` <kbd>Click</kbd>, select all of the blank glyphs:
 
 ![screen][docs/4.png]
 
-### 3) Make all the glyphs to have zero width:
+### 4) Make all the glyphs to have zero width:
 
 Choose: `Tools` → `Action...` → `Metrics` → `Set width (0 C)`.
 
@@ -40,7 +40,7 @@ In the "Set width to" input field, type `0` and click "Ok".
 
 **Note:** If prompted, click "yes" to apply to all selected glyphs.
 
-### 4) Scale all the contours in glyphs to zero sized area:
+### 5) Scale all the contours in glyphs to zero sized area:
 
 Choose: `Tools` → `Action...` → `Contour` → `Scale`.
 
@@ -54,7 +54,7 @@ Check the "Proportional Scale" checkbox and type "0.01" into the "Horizontal Sca
 
 Repeat three or more times.
 
-### 5) Remove all hints, classes and kerning pairs:
+### 6) Remove all hints, classes and kerning pairs:
 
 Choose: `Tools` → `Action...` → `Hints and Guidelines` → `Remove hints/guides [BL N]`.
 
@@ -62,7 +62,7 @@ Choose: `Tools` → `Action...` → `Hints and Guidelines` → `Remove hints/gui
 
 **Note:** If prompted, click "yes" to apply to all selected glyphs.
 
-### 6) Remove all contours and points:
+### 7) Remove all contours and points:
 
 Choose: `Tools` → `Action...` → `Contour` → `CleanUp [E,4]` → `Simplify paths`.
 
@@ -72,7 +72,7 @@ Uncheck "Insert nodes at extremes (recommended)" box and type "1" into the "Simp
 
 **Note:** If prompted, click "yes" to apply to all selected glyphs.
 
-### 7) Finished!
+### 8) Finished!
 
 For what it's worth, here's the final look of the font when finished:
 
