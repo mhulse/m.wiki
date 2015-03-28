@@ -10,7 +10,7 @@
 
 ## [Amazon S3 CORS and Transmit](https://gist.github.com/mhulse/3663801) ([Google CORS info here](https://gist.github.com/mhulse/4362104))
 
-## Editing Links, resources & research
+## Links, resources & research
 
 * [From Illustrator To FontLab](http://jokke-svin.dk/from-illustrator-to-fontlab/)
 * [Font rendering in web browsers: a find-your-font adventure](http://blog.webink.com/font-rendering-in-web-browsers-a-find-your-font-adventure/)
